@@ -20,6 +20,11 @@ local files created in the GitHub desktop and done with commit command, push ori
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/E.jpeg)
 
-using the umkc account created the jet brains account and took the free student account for a license.
+Using the UMKC account created the jet brains account and took the free student account for a license.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/F.jpeg)
+
+Using the UMKC email in the jet brains done with the installing of the Web Strom IDE
+and I created the new project and .html file was created.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/G.jpeg)
