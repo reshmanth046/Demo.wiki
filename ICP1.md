@@ -11,3 +11,7 @@ created a new repository
 Demo text file created
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/C.jpeg)
+
+Done with installing of GitHub desktop and signed in with git account and used clone command after its done success added the new file to project
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/D.jpeg)
