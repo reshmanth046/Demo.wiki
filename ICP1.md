@@ -28,3 +28,7 @@ Using the UMKC email in the jet brains done with the installing of the Web Strom
 and I created the new project and .html file was created.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/G.jpeg)
+
+Result of the .HTML file which was created in the project.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/H.jpeg)
