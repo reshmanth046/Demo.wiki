@@ -15,3 +15,7 @@ Demo text file created
 Done with installing of GitHub desktop and signed in with git account and used clone command after its done success added the new file to project
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/D.jpeg)
+
+local files created in the GitHub desktop and done with commit command, push origin and fetch origin.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/E.jpeg)
