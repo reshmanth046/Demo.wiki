@@ -1,18 +1,18 @@
 Web Programming Assignment 1
 
-Created an account for the github.com site
+Created an account for the github.com site.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/A.jpeg)
 
-created a new repository
+created a new repository.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/B.jpeg)
 
-A demo text file created
+A demo text file was created.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/C.jpeg)
 
-Done with installing of GitHub desktop and sign in with git account and used clone command after its done success added the new file to project
+Done with installing of GitHub desktop and sign in with git account and used clone command after its done success added the new file to project.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/D.jpeg)
 
@@ -20,6 +20,6 @@ local files created in the GitHub desktop and done with commit command, push ori
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/E.jpeg)
 
-using the umkc account created the jet brains account and took the free student account for license.
+using the umkc account created the jet brains account and took the free student account for a license.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/F.jpeg)
