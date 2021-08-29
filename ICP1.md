@@ -8,14 +8,18 @@ created a new repository
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/B.jpeg)
 
-Demo text file created
+A demo text file created
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/C.jpeg)
 
-Done with installing of GitHub desktop and signed in with git account and used clone command after its done success added the new file to project
+Done with installing of GitHub desktop and sign in with git account and used clone command after its done success added the new file to project
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/D.jpeg)
 
-local files created in the GitHub desktop and done with commit command, push origin and fetch origin.
+local files created in the GitHub desktop and done with commit command, push origin, and fetch origin.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/E.jpeg)
+
+using the umkc account created the jet brains account and took the free student account for license.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/F.jpeg)
