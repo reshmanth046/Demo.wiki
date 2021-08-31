@@ -37,3 +37,14 @@ pushing HTML code to the GITHUB.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/I.png)
 
+creating of new fork.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/J.jpeg)
+
+Testing pull request.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/K.jpeg)
+
+testing the issue.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/L.jpeg)
