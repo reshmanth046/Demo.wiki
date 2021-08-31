@@ -25,10 +25,15 @@ Using the UMKC account created the jet brains account and took the free student 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/F.jpeg)
 
 Using the UMKC email in the jet brains done with the installing of the Web Strom IDE
-and I created the new project and .html file was created.
+and I created the new project and a .html file was created.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/G.jpeg)
 
-Result of the .HTML file which was created in the project.
+Result of the. HTML file which was created in the project.
 
 ![](https://github.com/reshmanth046/Demo/blob/main/doc/H.jpeg)
+
+pushing HTML code to the GITHUB.
+
+![](https://github.com/reshmanth046/Demo/blob/main/doc/I.png)
+
